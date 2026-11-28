@@ -1,0 +1,8 @@
+{
+  "name": "Roshnik Herbal’s — Premium Herbal Medicine",
+  "description": "Premium herbal wellness and natural medicine catalog with persistent database, secure administrator dashboard, medicine management, and customer inquiry handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

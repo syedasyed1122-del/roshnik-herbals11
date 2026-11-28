@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-mint: #B9F0DF;
+  --color-navy: #153957;
+  --color-botanical: #294C45;
+  --color-canvas: #F2FBF7;
+  --color-subtext: #64746F;
+  --color-border-subtle: #D9E8E1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Tabular figures for pricing and stats */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
