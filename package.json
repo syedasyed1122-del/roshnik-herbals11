@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "build": "vite build",
+    "build": "node --input-type=module -e \"import fs from 'fs'; if(fs.existsSync('.aistudio')) fs.cpSync('.aistudio','public/.aistudio',{recursive:true}); if(fs.existsSync('uploads')) fs.cpSync('uploads','public/uploads',{recursive:true});\" && vite build",
     "start": "tsx server.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
